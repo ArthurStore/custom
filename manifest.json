@@ -1,0 +1,18 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "ArthurSMP Scoreboard by Arthur",
+        "name": "ArthurSMP Scoreboard",
+        "uuid": "a0d7defa-f732-4055-8c78-d7ee51b35673",
+        "version": [1, 0, 1],
+        "min_engine_version": [ 1, 16, 0 ]
+    },
+    "modules": [
+        {
+            "description": "ArthurSMP Scoreboard by arthur",
+            "type": "resources",
+            "uuid": "bf8413d2-f46e-48c4-80b8-de713fbc4661",
+            "version": [1, 0, 1]
+        }
+    ]
+}
